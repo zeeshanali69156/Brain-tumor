@@ -9,7 +9,7 @@ CLASSES = ["glioma", "meningioma", "notumor", "pituitary"]
 
 @st.cache_resource
 def load_model():
-    return tf.keras.models.load_model("brain_tumor_model.keras", compile=False)
+    return tf.keras.models.load_model("brain_tumor_model .keras", compile=False)
 
 
 st.title("Brain Tumor Detection")
